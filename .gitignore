@@ -1,0 +1,17 @@
+*.iml
+.gradle
+/local.properties
+# Folder .idea diabaikan, kecuali gradle.xml yang mengunci Gradle JDK ke jbr-21
+/.idea/*
+!/.idea/gradle.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+*.apk
+*.aab
+app/build
+
+# Berkas konfigurasi Firebase milikmu sendiri (jangan di-commit ke repo publik)
+# app/google-services.json
