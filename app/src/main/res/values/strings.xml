@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Kibasin</string>
+    <string name="channel_pengingat_nama">Pengingat Kibasin</string>
+    <string name="channel_pengingat_deskripsi">Pengingat EAS dan mata kuliah yang perlu dikibas</string>
+</resources>
